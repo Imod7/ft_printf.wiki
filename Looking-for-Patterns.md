@@ -23,3 +23,5 @@ _Checked in Test10_
   - print_number
 
 _Checked in Test1 and in Test2_
+
+- if flag_PLUS > 0 + flag_MINUS > 0
