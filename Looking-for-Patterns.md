@@ -1,17 +1,25 @@
-##### For all Argument types (?)
+#### For all Argument types (?)
 - When argument is a negative number : 
- - UNSET THE SPACE FLAG
- - UNSET THE PLUS FLAG
+ - UNSET THE flag_SPACE
+ - UNSET THE flag_PLUS
 
 _Checked in Test2_
 
-##### For Octal and Hex :
-- UNSET THE SPACE FLAG
+#### For Octal and Hex :
+- UNSET THE flag_SPACE
 
 _Checked in Test19_
 
-##### For Character :
-- UNSET THE SPACE FLAG
-- UNSET THE PLUS FLAG
+#### For Character :
+- UNSET THE flag_SPACE
+- UNSET THE flag_PLUS
 
 _Checked in Test10_
+
+#### For Integer :
+- if flag_PLUS > 0 + flag_ZERO > 0
+  - print_sign
+  - print_padding
+  - print_number
+
+_Checked in Test1 and in Test2_
