@@ -9,3 +9,9 @@ _Checked in Test2_
 - UNSET THE SPACE FLAG
 
 _Checked in Test19_
+
+##### For Character :
+- UNSET THE SPACE FLAG
+- UNSET THE PLUS FLAG
+
+_Checked in Test10_
