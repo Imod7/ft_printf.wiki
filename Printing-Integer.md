@@ -1,6 +1,6 @@
 #### When "print_integer" function is called :
 01. the argument is extracted from va_list
-02. function **minfw_vs_precision** is called [ddd](https://github.com/Imod7/ft_printf/wiki/Common-Functions)
+02. function **[minfw_vs_precision](https://github.com/Imod7/ft_printf/wiki/Common-Functions)** is called
 03. function **check_plusflag** is called
 04. function **check_modifier** is called which checks which modifier we have and typecasts accordingly
 05. function **check_negative_num** is called
