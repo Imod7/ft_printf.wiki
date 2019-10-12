@@ -1,22 +1,22 @@
-#### - For all Argument types (?)
+#### - FOR ALL SPECIFIERS (?)
 - When argument is a negative number : 
  - UNSET THE flag_SPACE
  - UNSET THE flag_PLUS
 
 _Checked in Test2_
 
-#### - For Octal and Hex :
+#### - FOR SPECIFIERS OCTAL & HEX :
 - UNSET THE flag_SPACE
 
 _Checked in Test19_
 
-#### - For Character :
+#### - FOR SPECIFIER CHARACTER :
 - UNSET THE flag_SPACE
 - UNSET THE flag_PLUS
 
 _Checked in Test10_
 
-#### - For Integer :
+#### - FOR SPECIFIER INTEGER :
 - if flag_PLUS > 0 + flag_ZERO > 0
   - print_sign
   - print_padding
@@ -24,12 +24,12 @@ _Checked in Test10_
 
 _Checked in Test1 and in Test2_
 
-#### - For String :
+#### - FOR SPECIFIER STRING :
 - if flag_PREC > 0 then we print only the number of characters that are equal to precision
 
 _Checked in Test49_
 
-#### - FOR ARGUMENT ZERO : 
+#### - WHEN ARGUMENT ZERO : 
 - if flag_MINUS > 0                -> Prints the zero
 - if flag_PLUS  > 0                -> Prints the zero
 - if NO FLAGS .                    -> Prints the zero
@@ -41,3 +41,7 @@ _Checked in Test49_
     - if flag_PREC > 0 && minfw > prec -> Doesn't print the zero
 
 _Checked in Test9, Test21, Test34, Test71_
+
+#### - WHEN PRECISION > MIN_FIELD_WIDTH : 
+
+_Checked in Test_
