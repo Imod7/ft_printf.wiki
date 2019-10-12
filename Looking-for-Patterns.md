@@ -28,3 +28,8 @@ _Checked in Test1 and in Test2_
 - if flag_PREC > 0 then we print only the number of characters that are equal to precision
 
 _Checked in Test49_
+
+#### - FOR ARGUMENT ZERO :
+
+
+_Checked in Test9, Test21, Test71_
