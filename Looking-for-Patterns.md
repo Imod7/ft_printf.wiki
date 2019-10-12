@@ -1,22 +1,22 @@
-#### For all Argument types (?)
+#### - For all Argument types (?)
 - When argument is a negative number : 
  - UNSET THE flag_SPACE
  - UNSET THE flag_PLUS
 
 _Checked in Test2_
 
-#### For Octal and Hex :
+#### - For Octal and Hex :
 - UNSET THE flag_SPACE
 
 _Checked in Test19_
 
-#### For Character :
+#### - For Character :
 - UNSET THE flag_SPACE
 - UNSET THE flag_PLUS
 
 _Checked in Test10_
 
-#### For Integer :
+#### - For Integer :
 - if flag_PLUS > 0 + flag_ZERO > 0
   - print_sign
   - print_padding
@@ -24,5 +24,7 @@ _Checked in Test10_
 
 _Checked in Test1 and in Test2_
 
-#### For String :
+#### - For String :
 - if flag_PREC > 0 then we print only the number of characters that are equal to precision
+
+_Checked in Test49_
