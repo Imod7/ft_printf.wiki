@@ -24,4 +24,5 @@ _Checked in Test10_
 
 _Checked in Test1 and in Test2_
 
-- if flag_PLUS > 0 + flag_MINUS > 0
+#### For String :
+- if flag_PREC > 0 then we print only the number of characters that are equal to precision
