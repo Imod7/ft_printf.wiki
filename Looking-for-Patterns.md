@@ -37,6 +37,8 @@ _Checked in Test1 and in Test2_
 
 _Checked in Test49_
 
+***
+
 #### - WHEN ARGUMENT ZERO : 
 - if flag_MINUS > 0                -> Prints the zero
 - if flag_PLUS  > 0                -> Prints the zero
