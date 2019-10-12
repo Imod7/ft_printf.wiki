@@ -55,6 +55,7 @@ _Checked in Test9, Test21, Test34, Test71_
 ***
 
 #### - WHEN PRECISION > MIN_FIELD_WIDTH : 
+- Prints as many as the PRECISION indicates (so it prints number and the rest zeros)
 
-_Checked in Test_
+_Checked in Test34_
 
