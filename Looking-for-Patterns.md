@@ -30,6 +30,9 @@ _Checked in Test1 and in Test2_
 _Checked in Test49_
 
 #### - FOR ARGUMENT ZERO :
+- if flag_PREC > 0                 -> Doesn't print the zero
+- if flag_PREC > 0 && prec = 0     -> Doesn't print the zero
+- if flag_PREC > 0 && minfw != 0   -> Doesn't print the zero
+- if flag_PREC > 0 && minfw > prec -> Doesn't print the zero
 
-
-_Checked in Test9, Test21, Test71_
+_Checked in Test9, Test21, Test34, Test71_
