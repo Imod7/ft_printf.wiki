@@ -34,5 +34,8 @@ _Checked in Test49_
 - if flag_PREC > 0 && prec = 0     -> Doesn't print the zero
 - if flag_PREC > 0 && minfw != 0   -> Doesn't print the zero
 - if flag_PREC > 0 && minfw > prec -> Doesn't print the zero
+- if flag_MINUS > 0                -> Prints the zero
+- if flag_PLUS  > 0                -> Prints the zero
+- if NO FLAGS .                    -> Prints the zero
 
 _Checked in Test9, Test21, Test34, Test71_
