@@ -29,13 +29,15 @@ _Checked in Test1 and in Test2_
 
 _Checked in Test49_
 
-#### - FOR ARGUMENT ZERO :
-- if flag_PREC > 0                 -> Doesn't print the zero
-- if flag_PREC > 0 && prec = 0     -> Doesn't print the zero
-- if flag_PREC > 0 && minfw != 0   -> Doesn't print the zero
-- if flag_PREC > 0 && minfw > prec -> Doesn't print the zero
+#### - FOR ARGUMENT ZERO : 
 - if flag_MINUS > 0                -> Prints the zero
 - if flag_PLUS  > 0                -> Prints the zero
 - if NO FLAGS .                    -> Prints the zero
+- In all other cases -> Doesn't print the zero
+ - Examples
+  - if flag_PREC > 0                 -> Doesn't print the zero
+  - if flag_PREC > 0 && prec = 0     -> Doesn't print the zero
+  - if flag_PREC > 0 && minfw != 0   -> Doesn't print the zero
+  - if flag_PREC > 0 && minfw > prec -> Doesn't print the zero
 
 _Checked in Test9, Test21, Test34, Test71_
