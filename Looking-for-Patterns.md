@@ -5,16 +5,22 @@
 
 _Checked in Test2_
 
+***
+
 #### - FOR SPECIFIERS OCTAL & HEX :
 - UNSET THE flag_SPACE
 
 _Checked in Test19_
+
+***
 
 #### - FOR SPECIFIER CHARACTER :
 - UNSET THE flag_SPACE
 - UNSET THE flag_PLUS
 
 _Checked in Test10_
+
+***
 
 #### - FOR SPECIFIER INTEGER :
 - if flag_PLUS > 0 + flag_ZERO > 0
@@ -23,6 +29,8 @@ _Checked in Test10_
   - print_number
 
 _Checked in Test1 and in Test2_
+
+***
 
 #### - FOR SPECIFIER STRING :
 - if flag_PREC > 0 then we print only the number of characters that are equal to precision
@@ -41,6 +49,8 @@ _Checked in Test49_
     - if flag_PREC > 0 && minfw > prec -> Doesn't print the zero
 
 _Checked in Test9, Test21, Test34, Test71_
+
+***
 
 #### - WHEN PRECISION > MIN_FIELD_WIDTH : 
 
