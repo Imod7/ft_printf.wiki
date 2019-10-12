@@ -40,9 +40,11 @@ _Checked in Test49_
 ***
 
 #### - WHEN ARGUMENT ZERO : 
-- if flag_MINUS > 0                -> Prints the zero
-- if flag_PLUS  > 0                -> Prints the zero
-- if NO FLAGS .                    -> Prints the zero
+- if flag_MINUS > 0                  -> Prints the zero
+- if flag_PLUS  > 0                  -> Prints the zero
+- if NO FLAGS                        -> Prints the zero
+- if flag_MINUS > 0 & precision > 0  -> Prints as many zeros as the precision
+
 - In all other cases -> Doesn't print the zero
   - Examples
     - if flag_PREC > 0                 -> Doesn't print the zero
@@ -56,6 +58,8 @@ _Checked in Test9, Test21, Test34, Test71_
 
 #### - WHEN PRECISION > MIN_FIELD_WIDTH : 
 - Prints as many as the PRECISION indicates (so it prints number and the rest zeros)
+BUT
+- if the padding is printed first and then the number I need to know somehow that the precision/width is kept for after when I will print the number
 
 _Checked in Test34_
 
