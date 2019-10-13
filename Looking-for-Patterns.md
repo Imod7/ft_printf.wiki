@@ -94,12 +94,10 @@ _Checked in Test36_
 
 ***
 
-#### - WHEN ARGUMENT is NEGATIVE && FLAG MINUS  
-OR
-#### - WHEN ARGUMENT is NEGATIVE && FLAG ZERO  
-- calling function check_negative_num where I increase special_chars ++ because of FLAG
+#### - WHEN ARGUMENT is NEGATIVE && minfw > precision  
+- calling function check_negative_num where I increase special_chars ++ 
 - print padding is called first where I will substract special_chars
 - print sign
 - print number
 
-_Checked in Test4, Test35_
+_Checked in Test4, Test5, Test6, Test35_
