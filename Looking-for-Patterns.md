@@ -63,3 +63,10 @@ BUT
 
 _Checked in Test34_
 
+***
+
+#### - WHEN PRECISION > ARG_LEN : 
+- Fill the difference with zeros
+
+_Checked in Test40_
+
