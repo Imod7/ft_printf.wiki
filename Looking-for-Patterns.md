@@ -96,7 +96,7 @@ _Checked in Test36_
 
 #### - WHEN ARGUMENT is NEGATIVE && FLAG MINUS  
 OR
-- WHEN ARGUMENT is NEGATIVE && FLAG ZERO  
+#### - WHEN ARGUMENT is NEGATIVE && FLAG ZERO  
 - calling function check_negative_num where I increase special_chars ++ because of FLAG MINUS
 - print padding is called first where I will substract special_chars
 - print sign
