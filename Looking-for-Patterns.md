@@ -68,10 +68,12 @@ _Checked in Test34_
 #### - When PRECISION > ARG_LEN && PRECISION < MIN_FW : 
 - Fill the difference with zeros and then print the number
 - Total width = min_fw
+
 _Checked in Test40_
 
 #### - When PRECISION > ARG_LEN && PRECISION > MIN_FW : 
 - Fill the difference with zeros and then print the number
 - Total width = precision
+
 _Checked in Test21_
 
