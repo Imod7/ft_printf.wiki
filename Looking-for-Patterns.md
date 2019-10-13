@@ -82,3 +82,22 @@ _Checked in Test20, Test21 (2nd example), Test40_
 
 _Checked in Test21 (1st example)_
 
+***
+
+#### - WHEN ARGUMENT is NEGATIVE : 
+- calling function check_negative_num - no increase of special chars
+- print sign
+- print number
+- print padding
+
+_Checked in Test36_
+
+***
+
+#### - WHEN ARGUMENT is NEGATIVE && FLAG MINUS : 
+- calling function check_negative_num where I increase special_chars ++ because of FLAG MINUS
+- print padding is called first where I will substract special_chars
+- print sign
+- print number
+
+_Checked in Test4, Test35_
