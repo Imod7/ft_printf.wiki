@@ -67,12 +67,13 @@ _Checked in Test34_
 
 #### - When PRECISION > ARG_LEN && PRECISION < MIN_FW : 
 - print space (_flag is present in Test40_)
+- I update variables special_chars (function minfw_vs_precision) that way if padding is printed first then it will substract the special_chars
 - Fill the difference (precision - len) with zeros
 - print the number
 - print pad_len
 - Total width = min_fw
 
-_Checked in Test40_
+_Checked in Test20, Test40_
 
 #### - When PRECISION > ARG_LEN && PRECISION > MIN_FW : 
 - print pad_len
