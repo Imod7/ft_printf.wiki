@@ -73,12 +73,12 @@ _Checked in Test34_
 - print pad_len
 - Total width = min_fw
 
-_Checked in Test20, Test40_
+_Checked in Test20, Test21 (2nd example), Test40_
 
 #### - When PRECISION > ARG_LEN && PRECISION > MIN_FW : 
 - print pad_len
 - print the number
 - Total width = precision
 
-_Checked in Test21_
+_Checked in Test21 (1st example)_
 
