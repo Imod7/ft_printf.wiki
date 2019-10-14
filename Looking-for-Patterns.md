@@ -44,7 +44,7 @@ _Checked in Test49_
 
 - if flag PLUS is ON      -> prints the plus sign and a zero                 
 
-_Test21 (3rd example)_
+- _Test21 (3rd example)_
 
 - if NO FLAGS             -> prints a zero
 
