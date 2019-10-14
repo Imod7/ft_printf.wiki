@@ -42,25 +42,15 @@ _Checked in Test49_
 #### - WHEN ARGUMENT ZERO : 
 ##### PRINTS the zero : 
 
-- if flag PLUS is ON      -> prints the plus sign and a zero                 
+- if flag PLUS is ON      -> prints the plus sign and a zero   (_Test21 (3rd example)_)
 
-- _Test21 (3rd example)_
+- if NO FLAGS             -> prints a zero (_Test21 (4th example), Test 34 (2nd example)_)
 
-- if NO FLAGS             -> prints a zero
+- if flag ZERO is ON && minfw > precision   -> prints as many zeros as the precision BUT width == min_fw (_Test21 (4th example)_)
 
-_Test21 (4th example), Test 34 (2nd example)_
+- if flag_PLUS  > 0 && minfw < precision    -> prints zero == precision without counting the PLUS (_Test34 (last example)_)
 
-- if flag ZERO is ON && minfw > precision   -> prints as many zeros as the precision BUT width == min_fw
-
-_Test21 (4th example)_
-
-- if flag_PLUS  > 0 && minfw < precision    -> prints zero == precision without counting the PLUS
-
-_Test34 (last example)_
-
-- if flag_MINUS is ON                       -> prints a zero
-
-_Test71_
+- if flag_MINUS is ON                       -> prints a zero (_Test71_)
 
 ##### DOESN'T print the zero :
   - if flag_PREC is ON                       -> Test9 (1st example)
