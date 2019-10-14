@@ -40,14 +40,17 @@ _Checked in Test49_
 ***
 
 #### - WHEN ARGUMENT ZERO : 
--> Prints the zero
-   - if flag PLUS is ON                       -> Test21 (3rd example)
-   - if flag_MINUS > 0                  -> Prints the zero
-   - if flag_PLUS  > 0                  -> Prints the zero
-   - if NO FLAGS                        -> Prints the zero
-   - if flag_MINUS > 0 & precision > 0  -> Prints as many zeros as the precision
+-> PRINTS the zero : 
+   - if flag PLUS is ON                       
 
-- DOESN'T print the zero :
+_Test21 (3rd example)_
+
+   - if NO FLAGS                              -> Test21 (4th example), Test 34 (2nd example)
+   - if flag ZERO is ON && minfw > precision  -> Test21 (4th example) -> prints as many zeros as the precision BUT width == min_fw
+   - if flag_PLUS  > 0 && minfw < precision   -> Test34 (last example) -> prints zero == precision without counting the PLUS
+   - if flag_MINUS is ON                      -> Test71 -> prints a zero
+
+-> DOESN'T print the zero :
   - if flag_PREC is ON                       -> Test9 (1st example)
   - if flag_PREC is ON && precision = 0      -> Test9 (2nd example)
   - if flag_PREC is ON && minfw > precision  -> Test9 (3rd example)
