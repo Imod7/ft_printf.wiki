@@ -102,3 +102,11 @@ _Checked in Test36_
 - print number
 
 _Checked in Test4, Test5, Test6, Test35_
+
+***
+
+#### - WHEN FLAG SPACE  
+- if FLAG_MINUS > 0 -> Print the space
+- if FLAG_MINUS == 0 -> Don't print the space (???)
+
+_Checked in Test4, Test8, Test40, Test63_
