@@ -55,6 +55,18 @@ _Checked in Test49_
 
 _Checked in Test9, Test21, Test34, Test71_
 
+#### Functionality :
+- The pad_len is set in function 'check_arg_zero' (not in print_padding as it is normally)
+  - There it checks if min_fw > precision && FLAG_ZERO is ON -> pad_len = min_fw - len_digits
+  - If min_fw > precision && FLAG_ZERO is OFF -> pad_len = min_fw - precision
+
+_Checked in Test9, Test54, Test56, Test72_
+
+#### IF FLAG ZERO is ON :
+- First prints the pad_len
+- then it prints the number (function print_number_int) -> it enters in the first if and prints the zero
+
+
 ***
 
 #### - WHEN PRECISION > MIN_FIELD_WIDTH : 
@@ -96,12 +108,12 @@ _Checked in Test36_
 ***
 
 #### - WHEN ARGUMENT is NEGATIVE && minfw > precision  
-- calling function check_negative_num where I increase special_chars ++ 
-- print padding is called first where I will substract special_chars
-- print sign
-- print number
+- pad_len = min_fw - special_chars - len_digits (_Test4, Test5_)
 
-_Checked in Test4, Test5, Test6, Test35_
+#### - WHEN ARGUMENT is NEGATIVE && minfw == precision  
+- pad_len = min_fw - len_digits (_Test73_)
+
+_Checked in Test4, Test5, Test6, Test35, Test73_
 
 ***
 
