@@ -122,3 +122,42 @@ _Checked in Test4, Test5, Test6, Test35, Test73_
 - if Padding is printed first -> Don't print the space 
 
 _Checked in Test4, Test8, Test40, Test63_
+
+***
+
+#### - WHEN HASHTAG FLAG is ON && SPECIFIER OCTAL && minfw > precision :   
+- function print_order where : 
+  - if HT and octal and minfw > precision -> special_chars++
+  - print padding
+  - print sign
+- function unsign_checkht where : 
+  - if HT and octal and minfw > precision -> total++ and special++
+- function print_number
+
+_Checked in Test18 (2nd), Test19 (2nd)_
+
+***
+
+#### - WHEN HASHTAG FLAG is ON && SPECIFIER OCTAL && minfw < precision :   
+- function print_order where : 
+  - if HT and octal and minfw < precision -> SO special_chars NOT INCREASED
+  - print padding
+  - print sign
+- function unsign_checkht where : 
+  - if HT and octal and minfw < precision -> SO total and special NOT INCREASED
+- function print_number
+
+_Checked in Test77_
+
+
+***
+
+#### - WHEN HASHTAG FLAG is ON && SPECIFIER OCTAL && minfw > precision && MINUS FLAG :   
+- function unsign_checkht where : 
+  - if HT and octal -> total++ 
+- function unsig_minus where : 
+  - NO if octal and ht -> special_chars++ NO
+  - print_number
+  - print_inverse (print_sign, print_padding)
+
+_Checked in Test18 (4th), Test19 (3rd)_
