@@ -149,7 +149,6 @@ _Checked in Test18 (2nd), Test19 (2nd)_
 
 _Checked in Test77_
 
-
 ***
 
 #### - WHEN HASHTAG FLAG is ON && SPECIFIER OCTAL && minfw > precision && MINUS FLAG :   
@@ -161,3 +160,34 @@ _Checked in Test77_
   - print_inverse (print_sign, print_padding)
 
 _Checked in Test18 (4th), Test19 (3rd)_
+
+***
+
+#### - WHEN HASHTAG && HEX && minfw > precision :   
+- function unsign_checkht where : 
+  - if minfw > precision -> special_chars += 2 so it prints the correct pad_len in print_padding
+
+also added in print_order where : 
+  - if minfw > precision -> special_chars += 2 so it prints the correct pad_len in print_padding
+
+_Checked in Test26, Test30, Test76_
+
+***
+
+#### - WHEN HASHTAG && HEX && minfw < precision :   
+- function unsign_checkht where : 
+  - if minfw > precision -> special_chars NOT INCREMENTED
+
+also added in print_order where : 
+  - if minfw > precision -> special_chars NOT INCREMENTED
+
+_Checked in Test78_
+
+***
+
+#### - WHEN HASHTAG && POINTER :   
+- function unsign_checkht where : 
+  - if minfw > precision && argtype != p -> special_chars NOT INCREMENTED
+
+_Checked in Test37, Test38_
+
