@@ -52,6 +52,7 @@ _Checked in Test49_
   - if flag_PREC is ON                       -> Test9 (1st example)
   - if flag_PREC is ON && precision = 0      -> Test9 (2nd example)
   - if flag_PREC is ON && minfw > precision  -> Test9 (3rd example)
+  - if specifier U (unsigned) && MINUS       -> Test84
 
 _Checked in Test9, Test21, Test34, Test71_
 
