@@ -125,7 +125,7 @@ _Checked in Test4, Test8, Test40, Test63_
 
 ***
 
-#### - WHEN HASHTAG && OCTAL && minfw >= precision && precision < len_digits : 
+#### - WHEN HASHTAG && OCTAL && minfw >= precision or minfw < precision && precision < len_digits : 
 - function minfw_vs_precision where : ( this function DOESN'T AFFECT this case )
   - diff = precision - len
   - if precision > len && minfw > precision : special_chars += diff
@@ -134,7 +134,7 @@ _Checked in Test4, Test8, Test40, Test63_
   - print padding
   - print sign
 - function unsign_checkht where : 
-  - if HT and octal and minfw >= precision && prec < len -> prints a ZERO, total++ and special++
+  - if HT and octal && prec < len -> prints a ZERO, total++ and special++
 - function print_number where : 
   - if minfw >= precision && precision > len -> function length_precision_diff
   - total += len
@@ -153,7 +153,7 @@ _Checked in Test18 (2nd), Test19 (2nd)_
   - print padding
   - print sign
 - function unsign_checkht where : (DOESTN AFFECT this case)
-  - if HT and octal and minfw > precision && prec < len -> DOESNT print a ZERO, total++ and special++
+  - if HT and octal && prec < len -> DOESNT print a ZERO, total++ and special++
 - function print_number where : 
   - if minfw > precision && precision > len -> function length_precision_diff
   - total += len
