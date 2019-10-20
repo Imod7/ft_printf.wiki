@@ -58,8 +58,10 @@ _Checked in Test9, Test21, Test34, Test71_
 
 #### Functionality :
 - The pad_len is set in function 'check_arg_zero' (not in print_padding as it is normally)
-  - There it checks if min_fw > precision && FLAG_ZERO is ON -> pad_len = min_fw - len_digits
-  - If min_fw > precision && FLAG_ZERO is OFF -> pad_len = min_fw - precision
+  - There it checks if min_fw > precision && (FLAG_ZERO or HT or MINUS)  -> pad_len = min_fw - len_digits
+    _Checked in Test2, Test85_
+  - If min_fw > precision && NOT (FLAG_ZERO or HT or MINUS) -> pad_len = min_fw - precision
+    _Checked in Test9, Test54, Test56, Test74_
 
 _Checked in Test9, Test54, Test56, Test72_
 
