@@ -125,7 +125,10 @@ _Checked in Test4, Test8, Test40, Test63_
 
 ***
 
-#### - WHEN HASHTAG && OCTAL && minfw > precision :   
+#### - WHEN HASHTAG && OCTAL && minfw > precision && precision < len_digits : 
+- function minfw_vs_precision where : ( this function DOESN'T AFFECT this case )
+  - diff = precision - len
+  - if precision > len && minfw > precision : special_chars += diff
 - function print_order where : 
   - if HT and octal and minfw > precision -> special_chars++
   - print padding
@@ -138,6 +141,25 @@ _Checked in Test4, Test8, Test40, Test63_
   - function putnbr_octal
 
 _Checked in Test18 (2nd), Test19 (2nd)_
+
+***
+
+#### - WHEN HASHTAG && OCTAL && minfw > precision && precision > len_digits : 
+- function minfw_vs_precision where : 
+  - diff = precision - len
+  - if precision > len && minfw > precision : special_chars += diff
+- function print_order where : 
+  - if HT and octal and minfw > precision -> special_chars++
+  - print padding
+  - print sign
+- function unsign_checkht where : 
+  - if HT and octal and minfw > precision -> total++ and special++
+- function print_number where : 
+  - if minfw > precision && precision > len -> function length_precision_diff
+  - total += len
+  - function putnbr_octal
+
+_Checked in Test80_
 
 ***
 
