@@ -134,7 +134,7 @@ _Checked in Test4, Test8, Test40, Test63_
   - print padding
   - print sign
 - function unsign_checkht where : 
-  - if HT and octal and minfw >= precision -> total++ and special++
+  - if HT and octal and minfw >= precision && prec < len -> prints a ZERO, total++ and special++
 - function print_number where : 
   - if minfw >= precision && precision > len -> function length_precision_diff
   - total += len
