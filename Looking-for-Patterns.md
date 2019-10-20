@@ -125,20 +125,23 @@ _Checked in Test4, Test8, Test40, Test63_
 
 ***
 
-#### - WHEN HASHTAG FLAG is ON && SPECIFIER OCTAL && minfw > precision :   
+#### - WHEN HASHTAG && OCTAL && minfw > precision :   
 - function print_order where : 
   - if HT and octal and minfw > precision -> special_chars++
   - print padding
   - print sign
 - function unsign_checkht where : 
   - if HT and octal and minfw > precision -> total++ and special++
-- function print_number
+- function print_number where : 
+  - if minfw > precision && precision > len -> function length_precision_diff
+  - total += len
+  - function putnbr_octal
 
 _Checked in Test18 (2nd), Test19 (2nd)_
 
 ***
 
-#### - WHEN HASHTAG FLAG is ON && SPECIFIER OCTAL && minfw < precision :   
+#### - WHEN HASHTAG && OCTAL && minfw < precision :   
 - function print_order where : 
   - if HT and octal and minfw < precision -> SO special_chars NOT INCREASED
   - print padding
@@ -151,7 +154,7 @@ _Checked in Test77_
 
 ***
 
-#### - WHEN HASHTAG FLAG is ON && SPECIFIER OCTAL && minfw > precision && MINUS FLAG :   
+#### - WHEN HASHTAG && OCTAL && minfw > precision && MINUS FLAG :   
 - function unsign_checkht where : 
   - if HT and octal -> total++ 
 - function unsig_minus where : 
