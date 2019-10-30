@@ -56,6 +56,12 @@ _Checked in Test49_
 
 _Checked in Test9, Test21, Test34, Test71_
 
+#### Prints/Doesnt print the sign :
+- If its x -> it doesnt print the sign 0x
+- If its p -> it prints the sign 0x
+
+_Checked in Test33, Test54, Test87, Test91_
+
 #### Functionality :
 - The pad_len is set in function 'check_arg_zero' (not in print_padding as it is normally)
   - There it checks if min_fw > precision && (FLAG_ZERO or HT)  
