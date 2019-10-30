@@ -37,6 +37,10 @@ _Checked in Test1 and in Test2_
 
 _Checked in Test49_
 
+- if flag_PREC > 0 && precision = 0 or missing -> the string is not printed but the padding (if specified) yes
+
+_Checked in Test93_
+
 ***
 
 #### - WHEN ARGUMENT ZERO :
@@ -71,11 +75,13 @@ _Checked in Test33, Test54, Test87, Test91_
 
   - If min_fw > precision && NOT (FLAG_ZERO or HT) 
     -> pad_len = min_fw - precision -> (because it doesn't print the zero)
+
+    _Checked in Test9, Test54, Test56, Test74, Test86_
    
   - If min_fw > precision && MODIFIER p
     -> pad_len = min_fw - special_chars - len -> (because it prints the 0x and the zero)
 
-    _Checked in Test9, Test54, Test56, Test74, Test86_
+    _Checked in Test91_
 
 
 _Checked in Test9, Test54, Test56, Test72_
