@@ -72,6 +72,9 @@ _Checked in Test33, Test54, Test87, Test91_
   - If min_fw > precision && NOT (FLAG_ZERO or HT) 
     -> pad_len = min_fw - precision -> (because it doesn't print the zero)
    
+  - If min_fw > precision && MODIFIER p
+    -> pad_len = min_fw - special_chars - len -> (because it prints the 0x and the zero)
+
     _Checked in Test9, Test54, Test56, Test74, Test86_
 
 
