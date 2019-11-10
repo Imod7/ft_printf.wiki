@@ -43,6 +43,13 @@ _Checked in Test93_
 
 ***
 
+#### - FOR SPECIFIER STRING & string = NULL :
+- 
+
+_Checked in Test99, Test100_
+
+***
+
 #### - WHEN ARGUMENT ZERO :
  
 #### PRINTS the zero : 
