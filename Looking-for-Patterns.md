@@ -71,7 +71,7 @@ _Checked in Test9, Test21, Test34, Test71_
 - If its x -> it doesnt print the sign 0x
 - If its p -> it prints the sign 0x
 
-_Checked in Test33, Test54, Test87, Test91_
+_Checked in Test33, Test54, Test87, Test91, Test85, Test165_
 
 #### Functionality :
 - The pad_len is set in function 'check_arg_zero' (not in print_padding as it is normally)
@@ -171,7 +171,7 @@ _Checked in Test4, Test8, Test40, Test63_
   - total += len
   - function putnbr_octal
 
-_Checked in Test18 (2nd), Test19 (2nd), Test85, Test165_
+_Checked in Test18 (2nd), Test19 (2nd)_
 
 ***
 
