@@ -171,7 +171,7 @@ _Checked in Test4, Test8, Test40, Test63_
   - total += len
   - function putnbr_octal
 
-_Checked in Test18 (2nd), Test19 (2nd)_
+_Checked in Test18 (2nd), Test19 (2nd), Test85, Test165_
 
 ***
 
